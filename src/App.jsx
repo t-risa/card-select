@@ -304,7 +304,7 @@ export default function App() {
           <button style={styles.startBtn} onClick={() => { setStep("quiz"); setAnimIn(true); }}>
             診断スタート →
           </button>
-          <p style={styles.introNote}>所要時間：約1分 ・ 20代・年収300〜600万円帯向け</p>
+          <p style={styles.introNote}>所要時間：約1分 ・ 20代・年収300〜700万円帯向け</p>
         </div>
       </div>
     );
